@@ -8,9 +8,9 @@ Each folder holds the writeup for that room: what the room covers, the steps I t
 
 | Room | Difficulty | Date | Status | Writeup |
 | --- | --- | --- | --- | --- |
-| [Pickle Rick](https://tryhackme.com/room/picklerick) | Easy | — | Template only | [labs/pickle-rick](labs/pickle-rick/) |
+| [Pickle Rick](https://tryhackme.com/room/picklerick) | Easy | not yet | Template only | [labs/pickle-rick](labs/pickle-rick/) |
 
-`Status` is `Complete` only when the writeup is finished. `Template only` means the folder exists as a placeholder and has no walkthrough in it yet. A dash in `Date` means the room is not dated yet.
+`Status` is `Complete` only when the writeup is finished. `Template only` means the folder exists as a placeholder and has no walkthrough in it yet. `not yet` in `Date` means I have not finished the room, so there is no date to put there.
 
 ## Structure
 
