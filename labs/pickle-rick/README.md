@@ -109,8 +109,6 @@ I tried sudo -l to see if we have any sudo permissions!
 
 ![sudo -l output showing NOPASSWD ALL for www-data](images/12-sudo-l.png)
 
-Press enter or click to view image in full size
-
 ## We can use any command as root without password!!!
 
 We got the 3rd flag in /root directory!
