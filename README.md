@@ -9,8 +9,9 @@ Each folder holds the writeup for that room: what the room covers, the steps I t
 | Room | Difficulty | Date | Status | Writeup |
 | --- | --- | --- | --- | --- |
 | [Pickle Rick](https://tryhackme.com/room/picklerick) | Easy | not recorded | Complete | [labs/pickle-rick](labs/pickle-rick/) |
+| [RootMe](https://tryhackme.com/room/rrootme) | not listed | not recorded | Complete | [labs/rootme](labs/rootme/) |
 
-`Status` is `Complete` when the writeup is written, and `Template only` when the folder is a placeholder with no walkthrough in it yet.
+`Status` is `Complete` when the writeup is written, and `Template only` when the folder is a placeholder with no walkthrough in it yet. `Difficulty` is filled in where the room page shows a rating, and reads `not listed` where it does not.
 
 ## Structure
 
@@ -21,7 +22,7 @@ labs/
     images/      the screenshots it uses
 ```
 
-The slug is the room's TryHackMe URL name, lowercased and hyphenated (`picklerick` becomes `pickle-rick`).
+The slug is the room's name, lowercased and hyphenated (`picklerick` becomes `pickle-rick`, `RootMe` becomes `rootme`).
 
 ## Notes on these writeups
 
