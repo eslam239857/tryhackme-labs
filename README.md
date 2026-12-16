@@ -8,9 +8,9 @@ Each folder holds the writeup for that room: what the room covers, the steps I t
 
 | Room | Difficulty | Date | Status | Writeup |
 | --- | --- | --- | --- | --- |
-| [Pickle Rick](https://tryhackme.com/room/picklerick) | Easy | not yet | Template only | [labs/pickle-rick](labs/pickle-rick/) |
+| [Pickle Rick](https://tryhackme.com/room/picklerick) | Easy | not recorded | Complete | [labs/pickle-rick](labs/pickle-rick/) |
 
-`Status` is `Complete` only when the writeup is finished. `Template only` means the folder exists as a placeholder and has no walkthrough in it yet. `not yet` in `Date` means I have not finished the room, so there is no date to put there.
+`Status` is `Complete` when the writeup is written, and `Template only` when the folder is a placeholder with no walkthrough in it yet.
 
 ## Structure
 
@@ -18,11 +18,12 @@ Each folder holds the writeup for that room: what the room covers, the steps I t
 labs/
   <room-slug>/
     README.md    the writeup for that room
+    images/      the screenshots it uses
 ```
 
 The slug is the room's TryHackMe URL name, lowercased and hyphenated (`picklerick` becomes `pickle-rick`).
 
 ## Notes on these writeups
 
-- Flags and answers appear only for rooms I have finished, and they are mine, not copied.
-- Commands are the ones I actually ran, with the target IP replaced where it would matter.
+- Commands are the ones I actually ran, kept as I ran them.
+- Flags are blocked out in the screenshots, the same way they were in the original writeup.
