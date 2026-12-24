@@ -14,6 +14,7 @@ Each folder holds the writeup for that room: what the room covers, the steps I t
 | [Brute It](https://tryhackme.com/room/bruteit) | Easy | 2026-12-19 | Complete | [labs/brute-it](labs/brute-it/) |
 | [Neighbour](https://tryhackme.com/room/neighbour) | Easy | 2026-12-24 | Complete | [labs/neighbour](labs/neighbour/) |
 | [TakeOver](https://tryhackme.com/room/takeover) | Easy | 2026-12-24 | Complete | [labs/takeover](labs/takeover/) |
+| [Corridor](https://tryhackme.com/room/corridor) | Easy | 2026-12-24 | Complete | [labs/corridor](labs/corridor/) |
 
 `Status` is `Complete` when the writeup is written, and `Template only` when the folder is a placeholder with no walkthrough in it yet. `Difficulty` is filled in where the room page shows a rating, and reads `not listed` where it does not.
 
